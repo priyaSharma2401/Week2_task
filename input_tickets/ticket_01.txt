@@ -1,0 +1,3 @@
+JIRA-101: Implement a new REST API for User Profile updates in SAP Hybris. 
+The task involves creating a new Service layer, adding a DAO method, 
+and modifying the UserAccount table to include a 'LastUpdated' timestamp.
